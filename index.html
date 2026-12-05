@@ -41,7 +41,7 @@
 <style>
 @font-face{ font-family:"SN Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("sn-instrument-v01.woff2") format("woff2"); }
 @font-face{ font-family:"SN Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("sn-instrument-italic-v01.woff2") format("woff2"); }
-@font-face{ font-family:"SN Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("sn-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SN Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("sn-pretendard-v02.woff2") format("woff2"); }
 
 /* 솔이눈 · "Monthly Notice" — 사장님 Booking Open 포스터 톤 · 종이 오프화이트 + 먹색 + 제주 회녹색 하나 */
 :root{
@@ -126,7 +126,7 @@ section[id]{ scroll-margin-top:112px; }
 /* 룩 */
 .looks{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
 .looks li{ margin:0; }
-.looks img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.looks img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
 .look-note{ margin-top:16px; font-size:.9rem; color:var(--soft); }
 .look-note a{ text-decoration:underline; text-decoration-color:var(--moss); text-underline-offset:3px; }
 
@@ -228,7 +228,7 @@ section[id]{ scroll-margin-top:112px; }
         <ul class="menu-line" aria-label="시술 메뉴">
           <li>Eyelash perm</li><li>Lash extension</li><li>Brow perm</li>
         </ul>
-        <p class="lead">정해진 디자인을 그대로 적용하기보다 한 분 한 분의 분위기에 자연스럽게 어우러지는 디자인을 찾아드립니다.</p>
+        <p class="lead">제주 연동에 위치한 속눈썹 전문샵 <span class="nw">솔이눈입니다.</span></p>
         <div class="btns">
           <a class="btn moss" href="sms:01073605895"><svg aria-hidden="true"><use href="#i-sms"/></svg>문자 문의</a>
           <a class="btn line" href="https://m.place.naver.com/place/1169510955/home" target="_blank" rel="noopener">네이버 플레이스</a>
@@ -262,15 +262,15 @@ section[id]{ scroll-margin-top:112px; }
       <div class="head reveal">
         <p class="no">02 · Looks</p>
         <h2 id="looks-h">Lash <span class="it">archive</span></h2>
-        <p>자연스럽고 편안한 데일리 디자인부터 또렷한 마스카라 연장, 애니메래쉬, 클래식 연장까지.</p>
+        <p>자연스럽고 편안한 데일리 디자인부터 또렷한 마스카라 연장, 애니메래쉬, 클래식 연장까지 정해진 디자인을 그대로 적용하기보다 한 분 한 분의 분위기에 자연스럽게 어우러지는 디자인을 찾아드립니다.</p>
       </div>
       <ul class="looks">
-        <li class="reveal"><img loading="lazy" src="sn-l1.webp" alt="자연스럽게 올라간 속눈썹펌을 한 눈매" width="640" height="800" /></li>
-        <li class="reveal"><img loading="lazy" src="sn-l2.webp" alt="가닥가닥 정돈된 속눈썹 옆모습" width="640" height="800" /></li>
-        <li class="reveal"><img loading="lazy" src="sn-l3.webp" alt="길게 뻗은 속눈썹 접사" width="640" height="800" /></li>
-        <li class="reveal"><img loading="lazy" src="sn-l4.webp" alt="눈꼬리까지 이어진 또렷한 속눈썹" width="640" height="800" /></li>
-        <li class="reveal"><img loading="lazy" src="sn-l5.webp" alt="위아래 속눈썹이 함께 정돈된 눈매" width="640" height="800" /></li>
-        <li class="reveal"><img loading="lazy" src="sn-l6.webp" alt="눈썹과 속눈썹이 함께 보이는 눈매" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look1.webp" alt="자연스럽게 올라간 속눈썹펌을 한 눈매" width="720" height="720" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look2.webp" alt="가닥가닥 정돈된 속눈썹 옆모습" width="720" height="720" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look3.webp" alt="길게 뻗은 속눈썹 접사" width="720" height="720" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look4.webp" alt="눈꼬리까지 이어진 또렷한 속눈썹" width="720" height="720" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look5.webp" alt="위아래 속눈썹이 함께 정돈된 눈매" width="720" height="720" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-look6.webp" alt="눈썹과 속눈썹이 함께 보이는 눈매" width="720" height="720" /></li>
       </ul>
       <p class="look-note reveal">더 많은 시술 사진은 <a href="https://www.instagram.com/solenoon._/" target="_blank" rel="noopener">인스타그램 @solenoon._</a>에서 <span class="nw">볼 수 있어요.</span></p>
     </div>
@@ -296,7 +296,7 @@ section[id]{ scroll-margin-top:112px; }
           <dl class="plist">
             <div class="row"><dt>브로우펌</dt><dd>35,000<small>원</small></dd></div>
             <div class="row"><dt>브라운점</dt><dd>40,000<small>원</small></dd></div>
-            <div class="row"><dt>래쉬애딕트</dt><dd>143,000<small>원</small></dd></div>
+            <div class="row"><dt>래쉬애딕트 <span class="nw">(상품)</span></dt><dd>143,000<small>원</small></dd></div>
           </dl>
         </div>
         <div class="reveal">
@@ -336,7 +336,6 @@ section[id]{ scroll-margin-top:112px; }
           </div>
         </div>
         <ul class="notes reveal" aria-label="예약 안내">
-          <li>제주속눈썹펌 또는 제주속눈썹연장을 찾고 계시다면 원하는 느낌을 편하게 말씀해주세요.</li>
           <li>예약 확정 안내시 문자로 주차 안내 이미지를 보내드리고있으니 확인해주세요.</li>
           <li>고정 휴무 외 평일 비고정 휴무가 있을수있습니다.</li>
         </ul>
@@ -360,9 +359,9 @@ section[id]{ scroll-margin-top:112px; }
           <dl class="info">
             <div class="row"><dt>Address</dt><dd>제주 제주시 신광로4길 17 <span class="nw">3층</span><small>대아갈비 건물 3층입니다.</small></dd></div>
             <div class="row"><dt>Hours</dt><dd>월 - 토 <span class="nw">10:00 - 20:00</span><small>일요일 정기휴무</small></dd></div>
-            <div class="row"><dt>Car</dt><dd>제주신광로4길17 로 검색 후 방문해주시면됩니다.<small>주차는 건물 뒷편 주차장과 건물 주변 꼬깔을 치우고 주차해주시면됩니다. 주차공간이 없을 경우 식당 입구 주차도 가능하십니다.</small><small>점심시간 및 오후 6-7시에는 다소 혼잡할 수 있습니다.</small></dd></div>
-            <div class="row"><dt>Bus</dt><dd>삼무공원사거리/롯데시티호텔 정류장 이나 제원아파트 정류장</dd></div>
-            <div class="row"><dt>Taxi</dt><dd>제주대아갈비 혹은 제원아파트1차 라고 말씀해주시면 샵 근처로 도착 가능하십니다.<small>간혹 네비 어플중 옛날 주소로 안내할수있으니 주소를 꼭 확인해주세요.</small></dd></div>
+            <div class="row"><dt>Car</dt><dd>제주신광로4길17 로 검색 후 방문해주시면됩니다.<small>간혹 네비 어플중 옛날 주소로 안내할수있으니 주소를 꼭 확인해주세요.</small><small>주차는 건물 뒷편 주차장과 건물 주변 꼬깔을 치우고 주차해주시면됩니다. 주차공간이 없을 경우 식당 입구 주차도 가능하십니다.</small><small>점심시간 및 오후 6-7시에는 다소 혼잡할 수 있습니다.</small></dd></div>
+            <div class="row"><dt>Bus</dt><dd>삼무공원사거리/롯데시티호텔 정류장 이나 제원아파트 정류장을 도착지로 와주시는게 가장 가깝습니다.</dd></div>
+            <div class="row"><dt>Taxi</dt><dd>제주대아갈비 혹은 제원아파트1차 라고 말씀해주시면 샵 근처로 도착 가능하십니다.</dd></div>
           </dl>
           <div class="btns">
             <a class="btn line" href="https://map.naver.com/p/entry/place/1169510955" target="_blank" rel="noopener">네이버 지도</a>
@@ -386,7 +385,7 @@ section[id]{ scroll-margin-top:112px; }
 
 <nav class="quick" aria-label="빠른 연락">
   <a href="sms:01073605895">문자 문의</a>
-  <a href="tel:01073605895">전화</a>
+  <a href="https://m.place.naver.com/place/1169510955/home" target="_blank" rel="noopener">플레이스</a>
   <a href="https://map.naver.com/p/entry/place/1169510955" target="_blank" rel="noopener">길찾기</a>
 </nav>
 
