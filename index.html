@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>솔이눈 SOLENOON | 제주 연동 속눈썹펌 · 속눈썹연장</title>
+<meta name="description" content="제주 제주시 신광로4길 17 3층, 연동 · 노형 · 제주공항과 가까운 속눈썹 전문샵 솔이눈. 노글루 클리닉펌 · 마스카라펌 · 클래식 · 볼륨 · 애니메 연장 · 브로우펌, 1:1 맞춤 디자인." />
+<meta name="theme-color" content="#F5F3EE" />
+<link rel="canonical" href="https://solenoon-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="솔이눈" />
+<meta property="og:title" content="솔이눈 SOLENOON · 제주 속눈썹" />
+<meta property="og:description" content="한 분 한 분의 분위기에 자연스럽게 어우러지는 디자인을 찾아드립니다." />
+<meta property="og:url" content="https://solenoon-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://solenoon-sample.lgt3232.workers.dev/og-solenoon.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "솔이눈",
+  "alternateName": "SOLENOON",
+  "url": "https://solenoon-sample.lgt3232.workers.dev/",
+  "image": "https://solenoon-sample.lgt3232.workers.dev/og-solenoon.jpg",
+  "telephone": "+82-10-7360-5895",
+  "priceRange": "30,000원 - 143,000원",
+  "address": { "@type": "PostalAddress", "streetAddress": "신광로4길 17 3층", "addressLocality": "제주시", "addressRegion": "제주특별자치도", "addressCountry": "KR" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 33.4887569, "longitude": 126.4881654 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "20:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/solenoon._/"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="sn-dmserif-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"SN Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("sn-dmserif-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SN Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("sn-dmserif-italic-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SN Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("sn-pretendard-v01.woff2") format("woff2"); }
+
+/* 솔이눈 · "Monthly Notice" — 사장님이 매달 올리는 Booking Open 포스터를 사이트 뼈대로 · 종이 오프화이트 + 먹색 + 제주 회녹색 하나 */
+:root{
+  --paper:#F5F3EE;
+  --mist:#E9EDE8;       /* 띠 · 회녹 안개 */
+  --ink:#1E1E1C;
+  --soft:#5B5B57;       /* 종이 6.2 · 띠 5.8 */
+  --line:#DCD9D1;
+  --moss:#4E5E55;       /* 포인트 글자 · 메인 버튼(종이 6.2 · 띠 5.8) */
+  --serif:"SN Serif", "SN Sans", serif;
+  --sans:"SN Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,64px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1180px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--moss); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+.it{ font-family:var(--serif); font-style:italic; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease, border-color .25s ease; }
+.btn.moss{ background:var(--moss); border-color:var(--moss); color:#fff; }
+.btn.line{ background:transparent; color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.moss:hover{ background:#3C4A42; border-color:#3C4A42; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--paper); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ font-family:var(--serif); font-size:1.4rem; letter-spacing:.14em; white-space:nowrap; line-height:1; }
+.logo small{ font-family:var(--sans); font-size:.74rem; letter-spacing:0; color:var(--soft); margin-left:8px; }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
+.nav a:not(.btn){ font-family:var(--serif); font-style:italic; font-size:1.05rem; color:var(--soft); white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--moss); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--serif); font-style:italic; font-size:1rem; color:var(--soft); }
+
+/* 히어로: 이달의 공지 */
+.hero{ position:relative; overflow:hidden; }
+.hero .grid{ display:grid; gap:36px; align-items:center; padding-top:clamp(40px,6vw,84px); padding-bottom:clamp(56px,8vw,104px); }
+.notice-tag{ display:inline-flex; align-items:center; gap:10px; font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
+.notice-tag::before{ content:""; width:28px; height:1px; background:var(--moss); }
+.hero h1{ margin-top:16px; font-family:var(--serif); font-weight:400; font-size:clamp(3.4rem,11vw,7.6rem); line-height:.94; letter-spacing:-.01em; }
+.hero h1 .it{ display:block; color:var(--moss); font-size:.56em; margin-top:8px; }
+.hero .menu-line{ list-style:none; margin:22px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px 18px; font-family:var(--serif); font-style:italic; font-size:1.1rem; color:var(--soft); }
+.hero .menu-line li::before{ content:"·"; margin-right:8px; color:var(--moss); font-style:normal; }
+.hero .lead{ margin-top:24px; font-size:clamp(1.05rem,2.3vw,1.2rem); font-weight:500; line-height:1.7; max-width:30em; text-wrap:balance; }
+.hero .btns{ margin-top:26px; }
+.poster{ position:relative; margin:0; }
+.poster img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
+.poster figcaption{ display:flex; justify-content:space-between; gap:12px; margin-top:10px; font-size:.82rem; color:var(--soft); letter-spacing:.04em; }
+.vmark{ display:none; }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(84px,11vw,128px) 0 0; }
+.band{ background:var(--mist); padding-bottom:clamp(84px,11vw,128px); margin-top:clamp(84px,11vw,128px); }
+.head{ display:grid; gap:10px; margin-bottom:clamp(28px,4.5vw,48px); }
+.head .no{ font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--serif); font-weight:400; font-size:clamp(2.3rem,6vw,4rem); line-height:1.02; text-wrap:balance; }
+.head h2 .it{ color:var(--moss); }
+.head p:not([class]){ color:var(--soft); max-width:38em; text-wrap:balance; }
+
+/* 디자인 */
+.design{ display:grid; gap:30px; }
+.design .say{ font-size:clamp(1.12rem,2.5vw,1.38rem); font-weight:600; line-height:1.7; text-wrap:balance; }
+.design .body p:not([class]){ color:var(--soft); text-wrap:balance; }
+.design .body p + p{ margin-top:10px; }
+.design .body .say + p{ margin-top:22px; }
+
+/* 룩 */
+.looks{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.looks li{ margin:0; }
+.looks img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.look-note{ margin-top:16px; font-size:.9rem; color:var(--soft); }
+.look-note a{ text-decoration:underline; text-decoration-color:var(--moss); text-underline-offset:3px; }
+
+/* 가격 목차 */
+.index{ display:grid; gap:clamp(28px,4vw,44px); }
+.index h3{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1px solid var(--ink); font-family:var(--serif); font-weight:400; font-size:1.6rem; line-height:1.1; }
+.index h3 small{ font-family:var(--sans); font-size:.82rem; font-weight:600; letter-spacing:.06em; color:var(--soft); }
+.index h3.next{ margin-top:clamp(28px,4vw,44px); }
+.plist{ margin:0; }
+.plist .row{ display:flex; align-items:baseline; gap:10px; padding:13px 0; border-bottom:1px solid var(--line); }
+.plist dt{ font-weight:600; }
+.plist .row::after{ content:""; order:2; flex:1; border-bottom:1px dotted var(--line); transform:translateY(-4px); }
+.plist dt{ order:1; }
+.plist dd{ order:3; margin:0; font-family:var(--serif); font-size:1.18rem; white-space:nowrap; font-variant-numeric:lining-nums tabular-nums; }
+.plist dd small{ font-family:var(--sans); font-size:.78rem; color:var(--soft); margin-left:2px; }
+.pnote{ margin-top:18px; font-size:.9rem; color:var(--soft); }
+
+/* 예약 */
+.book{ display:grid; gap:28px; align-items:center; }
+.notes{ list-style:none; margin:0; padding:0; border-top:1px solid var(--ink); }
+.notes li{ padding:14px 0 14px 18px; border-bottom:1px solid var(--line); position:relative; color:var(--soft); text-wrap:balance; }
+.notes li::before{ content:""; position:absolute; left:0; top:1.4em; width:8px; height:1px; background:var(--moss); }
+
+/* 오시는 길 */
+.visit{ display:grid; gap:30px; align-items:start; }
+.visit figure{ margin:0; }
+.visit figure img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.visit figcaption{ margin-top:8px; font-size:.84rem; color:var(--soft); }
+.info{ margin:0; border-top:1px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:76px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--serif); font-style:italic; font-size:1.05rem; }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.88rem; color:var(--soft); }
+.visit .btns{ margin-top:22px; }
+.mapframe{ width:100%; aspect-ratio:16/10; border:0; display:block; background:var(--mist); border-radius:var(--r); margin-top:clamp(28px,4vw,40px); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--ink); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:14px; }
+.foot .logo{ color:var(--ink); }
+.foot p{ margin:0 0 6px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3A3A37; }
+.quick a:first-child{ border-left:0; background:var(--moss); }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(24px); transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1); transition-delay:var(--d,0s); }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } }
+
+@media (min-width:640px){
+  .looks{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .index{ grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(32px,5vw,64px); }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:1.1fr .9fr; gap:clamp(40px,6vw,88px); padding-right:clamp(40px,5vw,72px); }
+  .vmark{ display:block; position:absolute; right:clamp(8px,1.6vw,28px); top:50%; transform:translateY(-50%) rotate(180deg); writing-mode:vertical-rl; font-family:var(--serif); font-size:clamp(1.6rem,2.4vw,2.2rem); letter-spacing:.32em; color:var(--soft); }
+  .design{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:start; }
+  .book{ grid-template-columns:1fr 1fr; gap:clamp(40px,6vw,88px); }
+  .visit{ grid-template-columns:.8fr 1.2fr; gap:clamp(40px,6vw,88px); }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:419.98px){ .site-head .logo small{ display:none; } .snav{ gap:14px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sms" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="솔이눈 처음으로">SOLENOON<small>솔이눈</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#design">Design</a><a href="#looks">Looks</a><a href="#menu">Menu</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+      <a class="btn moss" href="sms:01073605895">문자 문의</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#design">Design</a><a href="#looks">Looks</a><a href="#menu">Menu</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap grid">
+      <div class="reveal">
+        <p class="notice-tag">Jeju eye lash studio</p>
+        <h1 id="hero-h"><span id="month">Monthly</span><span class="it">Booking open</span></h1>
+        <ul class="menu-line" aria-label="시술 메뉴">
+          <li>Eyelash perm</li><li>Lash extension</li><li>Brow perm</li>
+        </ul>
+        <p class="lead">정해진 디자인을 그대로 적용하기보다 한 분 한 분의 분위기에 자연스럽게 어우러지는 디자인을 찾아드립니다.</p>
+        <div class="btns">
+          <a class="btn moss" href="sms:01073605895"><svg aria-hidden="true"><use href="#i-sms"/></svg>문자 문의</a>
+          <a class="btn line" href="https://m.place.naver.com/place/1169510955/home" target="_blank" rel="noopener">네이버 플레이스</a>
+        </div>
+      </div>
+      <figure class="poster reveal">
+        <img src="sn-hero.webp" alt="컬이 가지런하게 올라간 속눈썹펌 클로즈업" width="900" height="900" fetchpriority="high" />
+        <figcaption><span>SOLENOON</span><span>Jeju · 신광로4길 17</span></figcaption>
+      </figure>
+    </div>
+    <p class="vmark" aria-hidden="true">SOLENOON</p>
+  </section>
+
+  <section class="sec band" id="design" aria-labelledby="design-h">
+    <div class="wrap">
+      <div class="design">
+        <div class="head reveal">
+          <p class="no">01 · Design</p>
+          <h2 id="design-h">Made for <span class="it">your eyes</span></h2>
+        </div>
+        <div class="body reveal">
+          <p class="say">속눈썹펌과 속눈썹연장을 중심으로 고객님의 눈매와 얼굴형, 속눈썹의 길이와 방향, 평소 선호하는 분위기까지 고려해 1:1 맞춤 디자인으로 시술합니다.</p>
+          <p>속눈썹펌 역시 무조건 바짝 올리는 컬보다는 눈두덩이와 모의 길이, 원하는 느낌에 맞춰 컬을 디자인합니다.</p>
+          <p>어떤 디자인이 어울릴지 모르셔도 충분한 상담 후 눈매에 맞게 추천해드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="looks" aria-labelledby="looks-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">02 · Looks</p>
+        <h2 id="looks-h">Lash <span class="it">archive</span></h2>
+        <p>자연스럽고 편안한 데일리 디자인부터 또렷한 마스카라 연장, 애니메래쉬, 클래식 연장까지.</p>
+      </div>
+      <ul class="looks">
+        <li class="reveal"><img loading="lazy" src="sn-l1.webp" alt="자연스럽게 올라간 속눈썹펌을 한 눈매" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-l2.webp" alt="가닥가닥 정돈된 속눈썹 옆모습" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-l3.webp" alt="길게 뻗은 속눈썹 접사" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-l4.webp" alt="눈꼬리까지 이어진 또렷한 속눈썹" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-l5.webp" alt="위아래 속눈썹이 함께 정돈된 눈매" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="sn-l6.webp" alt="눈썹과 속눈썹이 함께 보이는 눈매" width="640" height="800" /></li>
+      </ul>
+      <p class="look-note reveal">더 많은 시술 사진은 <a href="https://www.instagram.com/solenoon._/" target="_blank" rel="noopener">인스타그램 @solenoon._</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">03 · Menu</p>
+        <h2 id="menu-h">Price <span class="it">index</span></h2>
+      </div>
+      <div class="index">
+        <div class="reveal">
+          <h3>Eyelash perm <small>속눈썹펌</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>노글루 클리닉속눈썹펌</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>블랙마스카라펌</dt><dd>45,000<small>원</small></dd></div>
+            <div class="row"><dt>딥클리닉펌</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>단백질필톡펌 <span class="nw">(블랙서비스)</span></dt><dd>60,000<small>원</small></dd></div>
+            <div class="row"><dt>언더펌</dt><dd>40,000<small>원</small></dd></div>
+          </dl>
+          <h3 class="next">Brow · etc <small>눈썹 · 기타</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>브로우펌</dt><dd>35,000<small>원</small></dd></div>
+            <div class="row"><dt>브라운점</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>래쉬애딕트</dt><dd>143,000<small>원</small></dd></div>
+          </dl>
+        </div>
+        <div class="reveal">
+          <h3>Lash extension <small>속눈썹연장</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>클래식디자인</dt><dd>60,000<small>원</small></dd></div>
+            <div class="row"><dt>볼륨디자인</dt><dd>70,000<small>원</small></dd></div>
+            <div class="row"><dt>가볍고편안한 펌포인트연장</dt><dd>85,000<small>원</small></dd></div>
+            <div class="row"><dt>애니메디자인</dt><dd>90,000<small>원</small></dd></div>
+            <div class="row"><dt>언더래쉬</dt><dd>30,000<small>원</small></dd></div>
+          </dl>
+          <h3 class="next">Membership <small>멤버십</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>속눈썹펌 멤버십 3회</dt><dd>110,000<small>원</small></dd></div>
+            <div class="row"><dt>블랙마스카라펌 4회</dt><dd>160,000<small>원</small></dd></div>
+            <div class="row"><dt>딥클리닉펌 4회</dt><dd>180,000<small>원</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="pnote reveal">속눈썹연장 디자인은 1:1 맞춤입니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="booking" aria-labelledby="booking-h">
+    <div class="wrap">
+      <div class="book">
+        <div class="reveal">
+          <div class="head">
+            <p class="no">04 · Booking</p>
+            <h2 id="booking-h">Text <span class="it">us first</span></h2>
+            <p>시술중 통화가 불가하며 문자로 문의 답변드리고있습니다.</p>
+          </div>
+          <div class="btns">
+            <a class="btn moss" href="sms:01073605895"><svg aria-hidden="true"><use href="#i-sms"/></svg>문자 문의</a>
+            <a class="btn line" href="https://m.place.naver.com/place/1169510955/home" target="_blank" rel="noopener">네이버 플레이스</a>
+            <a class="btn line" href="tel:01073605895"><svg aria-hidden="true"><use href="#i-phone"/></svg>010-7360-5895</a>
+          </div>
+        </div>
+        <ul class="notes reveal" aria-label="예약 안내">
+          <li>제주속눈썹펌 또는 제주속눈썹연장을 찾고 계시다면 원하는 느낌을 편하게 말씀해주세요.</li>
+          <li>예약 확정 안내시 문자로 주차 안내 이미지를 보내드리고있으니 확인해주세요.</li>
+          <li>고정 휴무 외 평일 비고정 휴무가 있을수있습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">05 · Visit</p>
+        <h2 id="visit-h">Find <span class="it">us</span></h2>
+        <p>연동과 노형, 제주 공항과 인접한 제주 속눈썹 전문샵 솔이눈입니다.</p>
+      </div>
+      <div class="visit">
+        <figure class="reveal">
+          <img loading="lazy" src="sn-door.webp" alt="SOLENOON 글자가 붙은 나무 문" width="720" height="900" />
+          <figcaption>솔이눈 입구</figcaption>
+        </figure>
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>제주 제주시 신광로4길 17 <span class="nw">3층</span><small>대아갈비 건물 3층입니다.</small></dd></div>
+            <div class="row"><dt>Hours</dt><dd>월 - 토 <span class="nw">10:00 - 20:00</span><small>일요일 정기휴무</small></dd></div>
+            <div class="row"><dt>Car</dt><dd>제주신광로4길17 로 검색 후 방문해주시면됩니다.<small>주차는 건물 뒷편 주차장과 건물 주변 꼬깔을 치우고 주차해주시면됩니다. 주차공간이 없을 경우 식당 입구 주차도 가능하십니다.</small><small>점심시간 및 오후 6-7시에는 다소 혼잡할 수 있습니다.</small></dd></div>
+            <div class="row"><dt>Bus</dt><dd>삼무공원사거리/롯데시티호텔 정류장 이나 제원아파트 정류장</dd></div>
+            <div class="row"><dt>Taxi</dt><dd>제주대아갈비 혹은 제원아파트1차 라고 말씀해주시면 샵 근처로 도착 가능하십니다.<small>간혹 네비 어플중 옛날 주소로 안내할수있으니 주소를 꼭 확인해주세요.</small></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1169510955" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="sms:01073605895"><svg aria-hidden="true"><use href="#i-sms"/></svg>문자 문의</a>
+          </div>
+          <iframe class="mapframe" src="https://www.google.com/maps?q=33.4887569,126.4881654&amp;z=17&amp;output=embed" title="솔이눈 위치 지도 · 제주 제주시 신광로4길 17" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">SOLENOON</p>
+    <p>솔이눈 · 제주 제주시 신광로4길 17 <span class="nw">3층</span> · <a href="tel:01073605895">010-7360-5895</a></p>
+    <p><span class="nw"><a href="https://m.place.naver.com/place/1169510955/home" target="_blank" rel="noopener">네이버 플레이스</a></span> · <span class="nw"><a href="https://www.instagram.com/solenoon._/" target="_blank" rel="noopener">@solenoon._</a></span></p>
+    <p>© SOLENOON</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="sms:01073605895">문자 문의</a>
+  <a href="tel:01073605895">전화</a>
+  <a href="https://map.naver.com/p/entry/place/1169510955" target="_blank" rel="noopener">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  /* 이달의 공지: 한국 시간 기준 달 이름(영문) · 실패하면 「Monthly」 그대로 */
+  try{
+    var m=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'long'}).format(new Date());
+    if(m){ document.getElementById('month').textContent=m; }
+  }catch(e){}
+
+  /* 리빌 · 안전망은 화면에 들어온 것만(숨긴 탭 · IO 없음이면 전부) · 스크롤로 지나친 것 켜기 · 다 켜지면 감시 해제 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 2400);
+  var tk=false;
+  function onScroll(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; var left=0; items.forEach(function(el){ if(el.classList.contains('is-in')) return; if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } }); if(!left){ window.removeEventListener('scroll',onScroll); } }); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  [].slice.call(document.querySelectorAll('.looks')).forEach(function(g){
+    [].slice.call(g.querySelectorAll('.reveal')).forEach(function(el,i){ el.style.setProperty('--d', (i%3)*0.1+'s'); });
+  });
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
