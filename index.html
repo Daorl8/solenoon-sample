@@ -36,14 +36,14 @@
   "sameAs": ["https://www.instagram.com/solenoon._/"]
 }
 </script>
-<link rel="preload" as="font" type="font/woff2" href="sn-dmserif-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="sn-instrument-v01.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
-@font-face{ font-family:"SN Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("sn-dmserif-v01.woff2") format("woff2"); }
-@font-face{ font-family:"SN Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("sn-dmserif-italic-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SN Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("sn-instrument-v01.woff2") format("woff2"); }
+@font-face{ font-family:"SN Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("sn-instrument-italic-v01.woff2") format("woff2"); }
 @font-face{ font-family:"SN Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("sn-pretendard-v01.woff2") format("woff2"); }
 
-/* 솔이눈 · "Monthly Notice" — 사장님이 매달 올리는 Booking Open 포스터를 사이트 뼈대로 · 종이 오프화이트 + 먹색 + 제주 회녹색 하나 */
+/* 솔이눈 · "Monthly Notice" — 사장님 Booking Open 포스터 톤 · 종이 오프화이트 + 먹색 + 제주 회녹색 하나 */
 :root{
   --paper:#F5F3EE;
   --mist:#E9EDE8;       /* 띠 · 회녹 안개 */
@@ -97,7 +97,7 @@ section[id]{ scroll-margin-top:112px; }
 .hero .grid{ display:grid; gap:36px; align-items:center; padding-top:clamp(40px,6vw,84px); padding-bottom:clamp(56px,8vw,104px); }
 .notice-tag{ display:inline-flex; align-items:center; gap:10px; font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
 .notice-tag::before{ content:""; width:28px; height:1px; background:var(--moss); }
-.hero h1{ margin-top:16px; font-family:var(--serif); font-weight:400; font-size:clamp(3.4rem,11vw,7.6rem); line-height:.94; letter-spacing:-.01em; }
+.hero h1{ margin-top:16px; font-family:var(--serif); font-weight:400; font-size:clamp(3.2rem,10.5vw,7.4rem); line-height:.95; letter-spacing:.02em; }
 .hero h1 .it{ display:block; color:var(--moss); font-size:.56em; margin-top:8px; }
 .hero .menu-line{ list-style:none; margin:22px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px 18px; font-family:var(--serif); font-style:italic; font-size:1.1rem; color:var(--soft); }
 .hero .menu-line li::before{ content:"·"; margin-right:8px; color:var(--moss); font-style:normal; }
@@ -106,7 +106,6 @@ section[id]{ scroll-margin-top:112px; }
 .poster{ position:relative; margin:0; }
 .poster img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
 .poster figcaption{ display:flex; justify-content:space-between; gap:12px; margin-top:10px; font-size:.82rem; color:var(--soft); letter-spacing:.04em; }
-.vmark{ display:none; }
 
 /* 섹션 머리 */
 .sec{ padding:clamp(84px,11vw,128px) 0 0; }
@@ -190,8 +189,7 @@ section[id]{ scroll-margin-top:112px; }
 @media (min-width:900px){
   section[id]{ scroll-margin-top:78px; }
   .snav{ display:none; }
-  .hero .grid{ grid-template-columns:1.1fr .9fr; gap:clamp(40px,6vw,88px); padding-right:clamp(40px,5vw,72px); }
-  .vmark{ display:block; position:absolute; right:clamp(8px,1.6vw,28px); top:50%; transform:translateY(-50%) rotate(180deg); writing-mode:vertical-rl; font-family:var(--serif); font-size:clamp(1.6rem,2.4vw,2.2rem); letter-spacing:.32em; color:var(--soft); }
+  .hero .grid{ grid-template-columns:1.1fr .9fr; gap:clamp(40px,6vw,88px); }
   .design{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:start; }
   .book{ grid-template-columns:1fr 1fr; gap:clamp(40px,6vw,88px); }
   .visit{ grid-template-columns:.8fr 1.2fr; gap:clamp(40px,6vw,88px); }
@@ -226,7 +224,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap grid">
       <div class="reveal">
         <p class="notice-tag">Jeju eye lash studio</p>
-        <h1 id="hero-h"><span id="month">Monthly</span><span class="it">Booking open</span></h1>
+        <h1 id="hero-h">SOLENOON<span class="it">Booking open</span></h1>
         <ul class="menu-line" aria-label="시술 메뉴">
           <li>Eyelash perm</li><li>Lash extension</li><li>Brow perm</li>
         </ul>
@@ -241,7 +239,6 @@ section[id]{ scroll-margin-top:112px; }
         <figcaption><span>SOLENOON</span><span>Jeju · 신광로4길 17</span></figcaption>
       </figure>
     </div>
-    <p class="vmark" aria-hidden="true">SOLENOON</p>
   </section>
 
   <section class="sec band" id="design" aria-labelledby="design-h">
@@ -395,12 +392,6 @@ section[id]{ scroll-margin-top:112px; }
 
 <script>
 (function(){
-  /* 이달의 공지: 한국 시간 기준 달 이름(영문) · 실패하면 「Monthly」 그대로 */
-  try{
-    var m=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'long'}).format(new Date());
-    if(m){ document.getElementById('month').textContent=m; }
-  }catch(e){}
-
   /* 리빌 · 안전망은 화면에 들어온 것만(숨긴 탭 · IO 없음이면 전부) · 스크롤로 지나친 것 켜기 · 다 켜지면 감시 해제 */
   var items=[].slice.call(document.querySelectorAll('.reveal'));
   var show=function(el){ el.classList.add('is-in'); };
